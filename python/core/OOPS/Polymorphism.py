@@ -111,7 +111,7 @@ class payment:
 class creditcardpayment(payment):
     def process(self,amount,card_type="union"):
         print(f"processing amount {amount} and type {card_type}")
-p=payment(10000)
+p=payment()
 cc=creditcardpayment()
 p.process(100000)
 cc.process(200000,"ATM")
@@ -203,7 +203,7 @@ def draw(shape):
     shape.draw()
 l=[circle(),square(),rectangle(),car()]
 for i in l:
-    draw(i)
+    i.draw()
 
 # Q10. Design a polymorphic system for payment handling (UPI, Card, Cash) — all have a pay() method.
 # Now implement a version that checks types explicitly using isinstance() before calling pay().
