@@ -140,7 +140,3 @@ class Student(Person):
 s=Student("siri",43)
 print(s.name)
 print(s.rollno)
-
-
-
-#.
